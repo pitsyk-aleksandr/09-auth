@@ -36,7 +36,7 @@ import { useQueryClient } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
 
 // Iмпорт функції для HTTP-запроса - створення нотатки
-import { createNote } from '@/lib/api';
+import { createNote } from '@/lib/api/clientApi';
 
 // Імпорт хука чернетки нотатки
 import { useNoteDraftStore } from '@/lib/store/noteStore';
@@ -51,23 +51,22 @@ import { useNoteDraftStore } from '@/lib/store/noteStore';
 // currentTag: string;
 // }
 
-
-  // -------------------------------------------------------------------------------------------
-  // Створюємо схему валідації для форми за допомогою Yup :
-  // Валідація поля title: рядок, мінімум 3 символи, максимум 50 символів, обов'язкове поле
-  // Валідація поля content: рядок, максимум 500 символів
-  // Валідація поля tag: рядок, має бути одним з перерахованих значень, обов'язкове поле
-  // const validationSchemaNoteForm = Yup.object({
-  //   title: Yup.string()
-  //     .min(3, 'Title must be at least 3 characters')
-  //     .max(50, 'Title must be at most 50 characters')
-  //     .required('Title is required'),
-  //   content: Yup.string().max(500, 'Content must be at most 500 characters'),
-  //   tag: Yup.string()
-  //     .oneOf(['Todo', 'Work', 'Personal', 'Meeting', 'Shopping'])
-  //     .required('Tag is required'),
-  // });
-  // ---------------------------------------------------------------------------------------------
+// -------------------------------------------------------------------------------------------
+// Створюємо схему валідації для форми за допомогою Yup :
+// Валідація поля title: рядок, мінімум 3 символи, максимум 50 символів, обов'язкове поле
+// Валідація поля content: рядок, максимум 500 символів
+// Валідація поля tag: рядок, має бути одним з перерахованих значень, обов'язкове поле
+// const validationSchemaNoteForm = Yup.object({
+//   title: Yup.string()
+//     .min(3, 'Title must be at least 3 characters')
+//     .max(50, 'Title must be at most 50 characters')
+//     .required('Title is required'),
+//   content: Yup.string().max(500, 'Content must be at most 500 characters'),
+//   tag: Yup.string()
+//     .oneOf(['Todo', 'Work', 'Personal', 'Meeting', 'Shopping'])
+//     .required('Tag is required'),
+// });
+// ---------------------------------------------------------------------------------------------
 
 // Компонент NoteForm
 export default function NoteForm() {

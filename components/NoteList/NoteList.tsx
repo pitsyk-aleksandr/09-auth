@@ -20,7 +20,7 @@ import Link from 'next/link';
 import toast from 'react-hot-toast';
 
 // Iмпорт функції для HTTP-запроса - видалення нотатки
-import { deleteNote } from '@/lib/api';
+import { deleteNote } from '@/lib/api/clientApi';
 
 // Оголошення інтерфейса NoteListProps, який описує типи для пропсів компонента.
 interface NoteListProps {

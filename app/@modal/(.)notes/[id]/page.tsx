@@ -21,7 +21,7 @@ import { QueryClient, HydrationBoundary, dehydrate } from '@tanstack/react-query
 import NotePreviewClient from './NotePreview.client';
 
 // Імпорт функції для HTTP-запроса - отримання деталей однієї нотатки за її ідентифікатором
-import { fetchNoteById } from '@/lib/api';
+import { fetchNoteById } from '@/lib/api/serverApi';
 
 // Прототип типу Props для компонента NoteDetails, який приймає об’єкт params з id нотатки
 type Props = {

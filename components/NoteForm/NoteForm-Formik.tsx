@@ -31,7 +31,7 @@ import { useMutation, useQueryClient } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
 
 // Iмпорт функції для HTTP-запроса - створення нотатки
-import { createNote } from '@/lib/api';
+import { createNote } from '@/lib/api/clientApi';
 
 // Оголошення інтерфейса NoteFormProps, який описує типи для пропсів компонента.
 interface NoteFormProps {

@@ -18,7 +18,7 @@ import { useRouter } from 'next/navigation';
 import Modal from '@/components/Modal/Modal';
 
 // Імпорт функції для HTTP-запроса - отримання деталей однієї нотатки за її ідентифікатором
-import { fetchNoteById } from '@/lib/api';
+import { fetchNoteById } from '@/lib/api/clientApi';
 
 const NotePreviewClient = () => {
   // Отримання параметру з URL

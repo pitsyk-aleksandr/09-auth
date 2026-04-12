@@ -33,7 +33,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: `NoteHub`,
     description: 'NoteHub - Your Personal Note',
-    url: `http://localhost:3000`,
     siteName: 'NoteHub',
     images: [
       {
@@ -47,6 +46,10 @@ export const metadata: Metadata = {
   },
 };
 
+// Додаємо провайдер авторизації у layout.tsx,
+// щоб дані про авторизацію були доступні в будь-якому компоненті застосунку:
+import AuthProvider from '@/components/AuthProvider/AuthProvider';
+
 export default function RootLayout({
   children,
   modal,
@@ -58,12 +61,14 @@ export default function RootLayout({
     <html lang="en">
       <body className={roboto.variable}>
         <TanStackProvider>
-          <Header />
-          <main>
+          <AuthProvider>
+            <Header />
+            {/* <main> */}
             {children}
             {modal}
-          </main>
-          <Footer />
+            {/* </main> */}
+            <Footer />
+          </AuthProvider>
         </TanStackProvider>
       </body>
     </html>

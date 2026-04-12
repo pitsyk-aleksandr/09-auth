@@ -4,6 +4,9 @@ import Link from 'next/link';
 // Імпорт стилів з модуля стилів
 import css from './Header.module.css';
 
+// Імпорт компонента AuthNavigation
+import AuthNavigation from '@/components/AuthNavigation/AuthNavigation';
+
 const Header = () => {
   return (
     <header className={css.header}>
@@ -17,21 +20,10 @@ const Header = () => {
               Home
             </Link>
           </li>
-          {/* <li className={css.navigationItem}>
-            <Link href="/notes" className={css.navigationLink}>
-              Notes
-            </Link>
-          </li> */}
-          <li className={css.navigationItem}>
-            <Link href="/notes/filter/all" className={css.navigationLink}>
-              Notes
-            </Link>
-          </li>
-          <li className={css.navigationItem}>
-            <Link href="/profile" className={css.navigationLink}>
-              Profile
-            </Link>
-          </li>
+
+          {/* Навігація для авторизації та авторизованих користувачів */}
+          <AuthNavigation />
+
           <li className={css.navigationItem}>
             <Link href="/about" className={css.navigationLink}>
               About
