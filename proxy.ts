@@ -10,7 +10,7 @@ import { parse } from 'cookie';
 import { checkSessionServer } from './lib/api/serverApi';
 
 // Для зручності створимо масив приватних маршрутів:
-const privateRoutes = ['/profile', '/notes/:path*', '/notes/filter/:path*'];
+const privateRoutes = ['/profile', '/notes/:path*'];
 const publicRoutes = ['/sign-in', '/sign-up'];
 
 // Експортуємо саму функцію proxy.
@@ -87,5 +87,5 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/profile/:path*', '/sign-in', '/sign-up', '/notes/:path*', '/notes/filter/:path*'],
+  matcher: ['/profile/:path*', '/sign-in', '/sign-up', '/notes/:path*'],
 };
