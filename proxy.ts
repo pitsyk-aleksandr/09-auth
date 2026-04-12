@@ -10,7 +10,7 @@ import { parse } from 'cookie';
 import { checkSessionServer } from './lib/api/serverApi';
 
 // Для зручності створимо масив приватних маршрутів:
-const privateRoutes = ['/profile', '/notes/:path*'];
+const privateRoutes = ['/profile', '/notes', '/notes/filter'];
 const publicRoutes = ['/sign-in', '/sign-up'];
 
 // Експортуємо саму функцію proxy.
